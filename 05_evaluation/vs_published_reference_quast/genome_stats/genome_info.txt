@@ -1,0 +1,18 @@
+reference chromosomes:
+	CP036546.1 (total length: 5325251 bp, total length without N's: 5325251 bp, maximal covered length: 5312736 bp)
+	CP036547.1 (total length: 78085 bp, total length without N's: 78085 bp, maximal covered length: 78085 bp)
+	CP036548.1 (total length: 8331 bp, total length without N's: 8331 bp, maximal covered length: 8331 bp)
+	CP036549.1 (total length: 5595 bp, total length without N's: 5595 bp, maximal covered length: 5595 bp)
+
+total genome size: 5417262
+
+gap min size: 50
+partial gene/operon min size: 100
+
+
+
+assembly                 | genome    | duplication | gaps      | genes     | partial   | operons   | partial   |
+                         | fraction  | ratio       | number    |           | genes     |           | operons   |
+========================================================================================================================
+Short_Reads_Only         | 98.556    | 1.006       | 46        | -         | -         | -         | -         |
+Hybrid_SPAdes            | 99.769    | 1.000       | 3         | -         | -         | -         | -         |

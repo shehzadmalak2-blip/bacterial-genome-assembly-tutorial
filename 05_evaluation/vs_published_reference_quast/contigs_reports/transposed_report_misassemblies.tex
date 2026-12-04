@@ -1,0 +1,14 @@
+\documentclass[12pt,a4paper]{article}
+\begin{document}
+\begin{table}[ht]
+\begin{center}
+\caption{All statistics are based on contigs of size $\geq$ 500 bp, unless otherwise noted (e.g., "\# contigs ($\geq$ 0 bp)" and "Total length ($\geq$ 0 bp)" include all contigs).}
+\begin{tabular}{|l*{20}{|r}|}
+\hline
+Assembly & \# misassemblies &   \# contig misassemblies &     \# c. relocations &     \# c. translocations &     \# c. inversions &   \# scaffold misassemblies &     \# s. relocations &     \# s. translocations &     \# s. inversions & \# misassembled contigs & Misassembled contigs length & \# local misassemblies & \# scaffold gap ext. mis. & \# scaffold gap loc. mis. & \# unaligned mis. contigs & \# mismatches & \# indels &     \# indels ($\leq$ 5 bp) &     \# indels ($>$ 5 bp) & Indels length \\ \hline
+Short\_Reads\_Only & 2 & 2 & 2 & 0 & 0 & 0 & 0 & 0 & 0 & 2 & 185693 & 1 & 0 & 0 & 0 & 257 & 24 & 15 & 9 & 691 \\ \hline
+Hybrid\_SPAdes & 3 & 3 & 1 & 0 & 2 & 0 & 0 & 0 & 0 & 1 & 4711593 & 1 & 0 & 0 & 0 & 269 & 45 & 42 & 3 & 326 \\ \hline
+\end{tabular}
+\end{center}
+\end{table}
+\end{document}

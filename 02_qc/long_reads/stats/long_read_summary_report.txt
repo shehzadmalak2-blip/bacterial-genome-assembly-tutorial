@@ -1,0 +1,64 @@
+================================================================================
+          Bacteroides fragilis S01 - Long Read QC Summary Report                
+================================================================================
+
+Dataset: SRR8893086.fastq.gz
+------------------------------------------------------------
+  Total Reads:              40,061
+  Total Bases:              381,507,246 bp (381.51 Mb)
+  Estimated Fold Coverage:  72.0x (assumed 5.3 Mb genome)
+  Read Length N50:          17,053 bp (L50 = 6,380)
+  Read Length N90:          4,536 bp (L90 = 23,204)
+  Median Read Length:       5,689.0 bp
+  Mean Read Length:         9,523.2 bp
+  Longest Read:             124,712 bp
+  Shortest Read:            5 bp
+  Mean Sampled Phred Q:     11.1
+  Read Length Breakdown:
+    < 1 kb      :   3,034 reads (  7.6%)
+    1 - 5 kb    :  15,044 reads ( 37.6%)
+    5 - 10 kb   :   9,679 reads ( 24.2%)
+    10 - 20 kb  :   7,312 reads ( 18.3%)
+    20 - 50 kb  :   4,440 reads ( 11.1%)
+    > 50 kb     :     552 reads (  1.4%)
+
+Dataset: SRR8893087.fastq.gz
+------------------------------------------------------------
+  Total Reads:              34,258
+  Total Bases:              203,871,786 bp (203.87 Mb)
+  Estimated Fold Coverage:  38.5x (assumed 5.3 Mb genome)
+  Read Length N50:          12,134 bp (L50 = 4,407)
+  Read Length N90:          2,579 bp (L90 = 18,629)
+  Median Read Length:       2,973.0 bp
+  Mean Read Length:         5,951.1 bp
+  Longest Read:             109,604 bp
+  Shortest Read:            5 bp
+  Mean Sampled Phred Q:     11.9
+  Read Length Breakdown:
+    < 1 kb      :   5,864 reads ( 17.1%)
+    1 - 5 kb    :  16,715 reads ( 48.8%)
+    5 - 10 kb   :   6,059 reads ( 17.7%)
+    10 - 20 kb  :   3,585 reads ( 10.5%)
+    20 - 50 kb  :   1,858 reads (  5.4%)
+    > 50 kb     :     177 reads (  0.5%)
+
+Dataset: SRR8893091.fastq.gz
+------------------------------------------------------------
+  Total Reads:              125,375
+  Total Bases:              550,098,278 bp (550.10 Mb)
+  Estimated Fold Coverage:  103.8x (assumed 5.3 Mb genome)
+  Read Length N50:          5,819 bp (L50 = 34,839)
+  Read Length N90:          2,499 bp (L90 = 87,765)
+  Median Read Length:       4,063.0 bp
+  Mean Read Length:         4,387.6 bp
+  Longest Read:             33,495 bp
+  Shortest Read:            51 bp
+  Mean Sampled Phred Q:     0.0
+  Read Length Breakdown:
+    < 1 kb      :   8,958 reads (  7.1%)
+    1 - 5 kb    :  68,530 reads ( 54.7%)
+    5 - 10 kb   :  43,690 reads ( 34.8%)
+    10 - 20 kb  :   4,132 reads (  3.3%)
+    20 - 50 kb  :      65 reads (  0.1%)
+    > 50 kb     :       0 reads (  0.0%)
+

@@ -1,0 +1,4 @@
+Assembly	# contigs (>= 0 bp)	# contigs (>= 1000 bp)	# contigs (>= 5000 bp)	# contigs (>= 10000 bp)	# contigs (>= 25000 bp)	# contigs (>= 50000 bp)	Total length (>= 0 bp)	Total length (>= 1000 bp)	Total length (>= 5000 bp)	Total length (>= 10000 bp)	Total length (>= 25000 bp)	Total length (>= 50000 bp)	# contigs	Largest contig	Total length	GC (%)	N50	N90	auN	L50	L90	# N's per 100 kbp
+Short_Reads_Only	259	71	59	53	42	31	5410476	5364263	5338440	5295505	5111161	4728023	79	424706	5369868	43.48	157810	40986	190454.8	11	34	7.45
+Hybrid_Contigs	132	5	5	3	3	3	5435137	5405340	5405340	5391260	5391260	5391260	5	4711593	5405340	43.45	4711593	601155	4174901.7	1	2	0.00
+Hybrid_Scaffolds	132	5	5	3	3	3	5435507	5405710	5405710	5391630	5391630	5391630	5	4711593	5405710	43.45	4711593	601155	4174626.7	1	2	1.85

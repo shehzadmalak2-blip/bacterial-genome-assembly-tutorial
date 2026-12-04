@@ -1,0 +1,23 @@
+Assembly	Short_Reads_Only	Hybrid_Contigs	Hybrid_Scaffolds
+# contigs (>= 0 bp)	259	132	132
+# contigs (>= 1000 bp)	71	5	5
+# contigs (>= 5000 bp)	59	5	5
+# contigs (>= 10000 bp)	53	3	3
+# contigs (>= 25000 bp)	42	3	3
+# contigs (>= 50000 bp)	31	3	3
+Total length (>= 0 bp)	5410476	5435137	5435507
+Total length (>= 1000 bp)	5364263	5405340	5405710
+Total length (>= 5000 bp)	5338440	5405340	5405710
+Total length (>= 10000 bp)	5295505	5391260	5391630
+Total length (>= 25000 bp)	5111161	5391260	5391630
+Total length (>= 50000 bp)	4728023	5391260	5391630
+# contigs	79	5	5
+Largest contig	424706	4711593	4711593
+Total length	5369868	5405340	5405710
+GC (%)	43.48	43.45	43.45
+N50	157810	4711593	4711593
+N90	40986	601155	601155
+auN	190454.8	4174901.7	4174626.7
+L50	11	1	1
+L90	34	2	2
+# N's per 100 kbp	7.45	0.00	1.85

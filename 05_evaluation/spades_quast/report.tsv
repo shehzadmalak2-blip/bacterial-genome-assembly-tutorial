@@ -1,0 +1,23 @@
+Assembly	SPAdes_Contigs	SPAdes_Scaffolds
+# contigs (>= 0 bp)	261	259
+# contigs (>= 1000 bp)	73	71
+# contigs (>= 5000 bp)	59	59
+# contigs (>= 10000 bp)	54	53
+# contigs (>= 25000 bp)	43	42
+# contigs (>= 50000 bp)	32	31
+Total length (>= 0 bp)	5409722	5410476
+Total length (>= 1000 bp)	5363509	5364263
+Total length (>= 5000 bp)	5332633	5338440
+Total length (>= 10000 bp)	5294851	5295505
+Total length (>= 25000 bp)	5110507	5111161
+Total length (>= 50000 bp)	4727369	4728023
+# contigs	81	79
+Largest contig	424706	424706
+Total length	5369114	5369868
+GC (%)	43.48	43.48
+N50	157810	157810
+N90	40986	40986
+auN	188721.9	190454.8
+L50	11	11
+L90	35	34
+# N's per 100 kbp	0.00	7.45

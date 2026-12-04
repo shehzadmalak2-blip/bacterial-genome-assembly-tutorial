@@ -1,0 +1,34 @@
+================================================================================
+        Bacteroides fragilis S01 - AMR & Mobile Element Characterization        
+================================================================================
+
+Reference publication: Sydenham et al., Microbial Genomics 2019 (Table 4 & Table 5)
+Assembly analyzed:    04_assemblies/hybrid_spades/scaffolds.fasta
+
+1. High-Confidence AMR Determinants Identified:
+--------------------------------------------------------------------------------
+Gene / Element   | Target Scaffold |     Start |       End |    % ID | Associated Resistance
+--------------------------------------------------------------------------------
+cfiA13_1         | NODE_1     |   457,687 |   456,261 |  97.55% | Meropenem / Imipenem (MIC >32)
+IS1187 (cfiA)    | NODE_1     |   458,846 |   457,666 |  98.15% | Promoter for cfiA (21 bp upstream!)
+erm(F)           | NODE_2     |   493,177 |   493,983 |  99.38% | Clindamycin (MIC >32)
+IS1187 (ermF)    | NODE_2     |   492,149 |   493,176 | 100.00% | Promoter for ermF (0 bp upstream!)
+nimE + ISBf6     | NODE_4     |         1 |     8,408 |  99.85% | Metronidazole (MIC 64, on 8.4 kb plasmid)
+tet(Q) - Copy 1  | NODE_1     | 3,939,357 | 3,941,781 |  97.49% | Tetracycline
+tet(Q) - Copy 2  | NODE_2     |   494,102 |   496,338 |  89.95% | Tetracycline
+bexA             | NODE_1     | 1,461,076 | 1,464,895 |  76.85% | Fluoroquinolone / Multidrug pump
+bexB             | NODE_1     | 2,073,825 | 2,075,462 |  90.79% | Fluoroquinolone / Multidrug pump
+pBFP35 plasmid   | NODE_5     |         1 |     5,672 |  99.82% | Cryptic plasmid replicon (5.7 kb)
+
+2. Key Biological Takeaways:
+--------------------------------------------------------------------------------
+  * Carbapenem Resistance: cfiA is activated by an upstream IS1187 insertion
+    element located just 21 bp upstream on the chromosome (NODE_1).
+  * Clindamycin Resistance: erm(F) is activated by a direct contiguous IS1187
+    insertion located immediately adjacent (0 bp gap) on NODE_2.
+  * Metronidazole Resistance: nimE is harbored on the circular 8.4 kb plasmid
+    pBFS01_2 (NODE_4) and activated by upstream transposon ISBf6.
+  * Plasmids Confirmed:
+      - NODE_3 (78.9 kb): Putative conjugative plasmid pBFS01_1 (~2x read depth)
+      - NODE_4 (8.4 kb):  Resistance plasmid pBFS01_2 harboring nimE (728x read depth)
+      - NODE_5 (5.7 kb):  Cryptic plasmid pBFS01_3 matching pBFP35 (782x read depth)

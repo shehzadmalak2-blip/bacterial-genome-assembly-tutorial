@@ -1,0 +1,9 @@
+# Optional environment: step 11 (Unicycler) and step 12 (Prokka)
+# Create with:  conda env create -f envs/wgs_ext.yml
+name: wgs_ext
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - unicycler=0.5.1
+  - prokka=1.15.6

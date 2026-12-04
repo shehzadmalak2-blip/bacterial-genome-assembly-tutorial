@@ -1,0 +1,29 @@
+# Sequencing reads: too large for GitHub. Download with scripts/01_download_raw_reads.sh
+*.fastq
+*.fastq.gz
+*.fq.gz
+01_raw_reads/**/*.csv.tmp
+
+# SPAdes / Unicycler working files (keep only final FASTA + graph, see below)
+04_assemblies/*/*
+!04_assemblies/*/contigs.fasta
+!04_assemblies/*/scaffolds.fasta
+!04_assemblies/*/assembly_graph_with_scaffolds.gfa
+
+# Regenerable intermediates and logs
+06_amr_annotation/blast_db/
+07_reference_genome/*.fna
+**/multiqc_data/
+**/*_multiqc_report_data/
+**/quast.log
+**/*.stdout
+**/*.stderr
+logs/
+blast_results.txt
+
+# Editor and OS files
+*.code-workspace
+.DS_Store
+.vscode/
+.idea/
+__pycache__/

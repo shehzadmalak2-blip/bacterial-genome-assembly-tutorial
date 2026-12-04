@@ -1,0 +1,4 @@
+##gff-version 3
+NODE_1_length_4711593_cov_37.001861	QUAST	possible_assembly_error	3384032	3384033	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_1_length_4711593_cov_37.001861	QUAST	possible_assembly_error	3397423	3397424	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_1_length_4711593_cov_37.001861	QUAST	possible_assembly_error	4572990	4572991	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 607619

@@ -1,0 +1,25 @@
+S1	E1	S2	E2	Reference	Contig	IDY	Ambiguous	Best_group
+1	141299	141299	1	CP036546.1	NODE_1_length_4711593_cov_37.001861	100.0		True
+fake: not a misassembly [linear representation of circular genome]
+2082522	5325251	3384032	141300	CP036546.1	NODE_1_length_4711593_cov_37.001861	99.99		True
+inversion
+2069131	2082521	3384033	3397423	CP036546.1	NODE_1_length_4711593_cov_37.001861	99.58		True
+inversion
+893572	2069130	4572990	3397424	CP036546.1	NODE_1_length_4711593_cov_37.001861	99.99		True
+relocation, inconsistency = 607619
+147351	285952	4711593	4572991	CP036546.1	NODE_1_length_4711593_cov_37.001861	99.97		True
+CONTIG	NODE_1_length_4711593_cov_37.001861	4711593	misassembled
+286763	887917	1	601155	CP036546.1	NODE_2_length_601155_cov_40.543918	99.99		True
+CONTIG	NODE_2_length_601155_cov_40.543918	601155	correct
+1	45589	45689	1	CP036547.1	NODE_3_length_78882_cov_78.900793	100.0		True
+local misassembly [linear representation of circular genome]
+44893	78085	78882	45690	CP036547.1	NODE_3_length_78882_cov_78.900793	100.0		True
+CONTIG	NODE_3_length_78882_cov_78.900793	78882	correct
+3965	8331	1	4367	CP036548.1	NODE_4_length_8408_cov_728.132637	100.0		True
+indel: indel (> 5bp) [linear representation of circular genome]
+1	4041	4368	8408	CP036548.1	NODE_4_length_8408_cov_728.132637	100.0		True
+CONTIG	NODE_4_length_8408_cov_728.132637	8408	correct
+3279	5595	1	2317	CP036549.1	NODE_5_length_5672_cov_781.938517	100.0		True
+indel: indel (> 5bp) [linear representation of circular genome]
+1	3355	2318	5672	CP036549.1	NODE_5_length_5672_cov_781.938517	100.0		True
+CONTIG	NODE_5_length_5672_cov_781.938517	5672	correct

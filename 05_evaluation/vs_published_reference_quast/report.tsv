@@ -1,0 +1,55 @@
+Assembly	Short_Reads_Only	Hybrid_SPAdes
+# contigs (>= 0 bp)	259	132
+# contigs (>= 1000 bp)	71	5
+# contigs (>= 5000 bp)	59	5
+# contigs (>= 10000 bp)	53	3
+# contigs (>= 25000 bp)	42	3
+# contigs (>= 50000 bp)	31	3
+Total length (>= 0 bp)	5410476	5435507
+Total length (>= 1000 bp)	5364263	5405710
+Total length (>= 5000 bp)	5338440	5405710
+Total length (>= 10000 bp)	5295505	5391630
+Total length (>= 25000 bp)	5111161	5391630
+Total length (>= 50000 bp)	4728023	5391630
+# contigs	79	5
+Largest contig	424706	4711593
+Total length	5369868	5405710
+Reference length	5417262	5417262
+GC (%)	43.48	43.45
+Reference GC (%)	43.46	43.46
+N50	157810	4711593
+NG50	157810	4711593
+N90	40986	601155
+NG90	39492	601155
+auN	190454.8	4174626.7
+auNG	188788.6	4165724.5
+L50	11	1
+LG50	11	1
+L90	34	2
+LG90	35	2
+# misassemblies	2	3
+# misassembled contigs	2	1
+Misassembled contigs length	185693	4711593
+# local misassemblies	1	1
+# scaffold gap ext. mis.	0	0
+# scaffold gap loc. mis.	0	0
+# unaligned mis. contigs	0	0
+# unaligned contigs	0 + 0 part	0 + 0 part
+Unaligned length	0	0
+Genome fraction (%)	98.556	99.769
+Duplication ratio	1.006	1.000
+# N's per 100 kbp	7.45	1.85
+# mismatches per 100 kbp	4.79	4.98
+# indels per 100 kbp	0.45	0.83
+Largest alignment	424706	3384032
+Total aligned length	5369437	5405063
+NA50	157810	3384032
+NGA50	157810	3384032
+NA90	37791	601155
+NGA90	34990	601155
+auNA	188846.4	2445694.7
+auNGA	187194.2	2440479.4
+LA50	11	1
+LGA50	11	1
+LA90	35	3
+LGA90	36	3

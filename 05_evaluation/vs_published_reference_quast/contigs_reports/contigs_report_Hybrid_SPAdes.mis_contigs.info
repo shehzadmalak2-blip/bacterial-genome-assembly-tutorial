@@ -1,0 +1,4 @@
+NODE_1_length_4711593_cov_37.001861
+Extensive misassembly (inversion) between 3384032 141300 and 3384033 3397423
+Extensive misassembly (inversion) between 3384033 3397423 and 4572990 3397424
+Extensive misassembly (relocation, inconsistency = 607619) between 4572990 3397424 and 4711593 4572991
