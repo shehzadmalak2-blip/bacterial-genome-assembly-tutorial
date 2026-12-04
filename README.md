@@ -1,4 +1,4 @@
-# Bacterial whole-genome sequencing: *Bacteroides fragilis* S01
+# Bacterial genome assembly tutorial: hybrid Illumina + Nanopore WGS of *Bacteroides fragilis*
 
 A hands-on training project that takes a multidrug-resistant clinical isolate of *Bacteroides fragilis* from raw sequencing reads to an assembled genome and a list of its resistance genes. It reproduces the S01 results from:
 
